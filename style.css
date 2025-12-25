@@ -1,0 +1,9 @@
+textarea {
+	width: 40vw;
+	height: 900px;
+}
+
+.flex {
+	display: flex;
+	justify-content: space-around;
+}
